@@ -1,3 +1,9 @@
+libqapt-qt6 (3.0.10deepin1) unstable; urgency=medium
+
+  * Bump version to 3.0.10deepin1
+
+ -- pengfeixx <913890897@qq.com>  Tue, 15 Dec 2026 15:31:39 +0800
+
 libqapt-qt6 (3.0.10) unstable; urgency=medium
 
   * fix: support en_US of polkit policy
